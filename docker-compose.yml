@@ -6,6 +6,7 @@ services:
       - "8888:8888"   # Jupyter Lab
       - "4040:4040"   # Spark UI (jobs em execução)
       - "4041:4041"   # Spark UI (segundo job, se houver)
+      - "8501:8501"   # Streamlit dashboard
     volumes:
       - ./:/home/jovyan/work
     environment:

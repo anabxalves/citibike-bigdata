@@ -20,6 +20,7 @@ RUN pip install --no-cache-dir \
     matplotlib \
     seaborn \
     jupyterlab-git \
-    mlflow
+    mlflow \
+    streamlit
 
 WORKDIR /home/jovyan/work
